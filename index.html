@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Smooth transition for showing/hiding sections */
+    .section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+      display: none;
+    }
+    .section.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-green-100">
+
+  <!-- Navigation Bar -->
+  <header class="bg-blue-100 shadow fixed w-full z-50">
+    <div class="container mx-auto px-4 flex justify-between items-center py-4">
+        <img src="ah logo.jpg" alt="Profile" class="rounded-full shadow-xl border-4 border-blue-100 w-20 h-20 object-cover ">
+      <h1 class="text-2xl font-bold text-blue-600" >MyPortfolio</h1>
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-6">
+        <a href="#home" class="nav-link text-gray-600 hover:text-blue-600">Home</a>
+        <a href="#about" class="nav-link text-gray-600 hover:text-blue-600">About</a>
+        <a href="#projects" class="nav-link text-gray-600 hover:text-blue-600">Projects</a>
+        <a href="#contact" class="nav-link text-gray-600 hover:text-blue-600">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow px-4">
+      <a href="#home" class="block py-2 nav-link">Home</a>
+      <a href="#about" class="block py-2 nav-link">About</a>
+      <a href="#projects" class="block py-2 nav-link">Projects</a>
+      <a href="#contact" class="block py-2 nav-link">Contact</a>
+    </div>
+  </header>
+
+  <!-- Sections -->
+  <main class="pt-20">
+
+    <!-- Home Section -->
+    <section id="home" class="section active text-center py-20">
+      <img src="profile101.jpg" alt="Profile" class="rounded-full shadow-xl border-4 border-blue-100 w-64 h-64 object-cover mx-auto">
+      <h2 class="text-4xl font-bold mb-4">Welcome to My Portfolio</h2>
+      <p class="text-gray-600 mb-6 max-w-xl mx-auto">
+        I'm a passionate developer who loves building beautiful and functional web applications.
+      </p>
+      <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700">
+        View My Work
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section py-20 px-6 max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8">About Me</h2>
+      <p class="text-gray-700 mb-6 text-center">
+        I am a web developer with experience in building modern, responsive websites and applications.
+      </p>
+      <h3 class="text-xl font-semibold mb-2">Skills</h3>
+      <ul class="list-disc pl-6 mb-6">
+        <li>HTML, CSS, JavaScript</li>
+        <li>TailwindCSS, React</li>
+        <li>Node.js, Express</li>
+      </ul>
+      <h3 class="text-xl font-semibold mb-2">Work Experience</h3>
+      <p class="mb-6">Frontend Developer - 2021 to Present</p>
+      <h3 class="text-xl font-semibold mb-2">Education</h3>
+      <p>Bachelor’s Degree in Computer Science</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section py-20 px-6 max-w-5xl mx-auto">
+          <!-- Projects Section -->
+    <section id="projects" class="section py-20 px-6 max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+      
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project Card 1 -->
+        <div class="bg-white shadow-md rounded-2xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition transform duration-300">
+          <img src="portofolio.jpg" alt="Project 1" class="w-full h-48 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+            <p class="text-gray-600 mb-4">A responsive single-page portfolio built with HTML, TailwindCSS, and JavaScript.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">HTML</span>
+              <span class="bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full">TailwindCSS</span>
+              <span class="bg-yellow-100 text-yellow-700 text-sm px-3 py-1 rounded-full">JavaScript</span>
+            </div>
+            <a href="#" class="text-blue-600 font-medium hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="bg-white shadow-md rounded-2xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition transform duration-300">
+          <img src="patiran ni walid.jpg" alt="Project 2" class="w-full h-48 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">E-Commerce UI</h3>
+            <p class="text-gray-600 mb-4">A modern e-commerce front-end design with a clean and minimal layout.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-purple-100 text-purple-700 text-sm px-3 py-1 rounded-full">React</span>
+              <span class="bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full">TailwindCSS</span>
+              <span class="bg-pink-100 text-pink-700 text-sm px-3 py-1 rounded-full">Framer Motion</span>
+            </div>
+            <a href="#" class="text-blue-600 font-medium hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="bg-white shadow-md rounded-2xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition transform duration-300">
+          <img src="wheather.png" alt="Project 3" class="w-full h-48 object-cover">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold mb-2">Weather App</h3>
+            <p class="text-gray-600 mb-4">A weather forecast app that uses an API to display real-time weather data.</p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="bg-blue-100 text-blue-700 text-sm px-3 py-1 rounded-full">JavaScript</span>
+              <span class="bg-gray-100 text-gray-700 text-sm px-3 py-1 rounded-full">API</span>
+              <span class="bg-green-100 text-green-700 text-sm px-3 py-1 rounded-full">TailwindCSS</span>
+            </div>
+            <a href="#" class="text-blue-600 font-medium hover:underline">View Project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    </section>
+<!-- Contact Section -->
+<section id="contact" class="section py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-12">Contact Me</h2>
+
+  <div class="grid md:grid-cols-2 gap-10">
+    <!-- Contact Info -->
+    <div class="space-y-6">
+      <div class="flex items-center space-x-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12H8m8-4H8m8 8H8m12-9V7a2 2 0 00-2-2H6a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2v-1" />
+        </svg>
+        <p class="text-gray-700 text-lg">email@example.com</p>
+      </div>
+      <div class="flex items-center space-x-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h1l2 4h3l2-4h1a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5z" />
+        </svg>
+        <p class="text-gray-700 text-lg">+63 912 345 6789</p>
+      </div>
+      <div class="flex items-center space-x-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 12l4.243-4.243M6.343 7.343L10.586 12l-4.243 4.243" />
+        </svg>
+        <p class="text-gray-700 text-lg">Zamboanga, Philippines</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="space-y-4 bg-white shadow-md p-6 rounded-2xl">
+      <div>
+        <label for="name" class="block text-gray-700 font-medium mb-1">Name</label>
+        <input type="text" id="name" placeholder="Your Name" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div>
+        <label for="email" class="block text-gray-700 font-medium mb-1">Email</label>
+        <input type="email" id="email" placeholder="Your Email" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div>
+        <label for="message" class="block text-gray-700 font-medium mb-1">Message</label>
+        <textarea id="message" rows="4" placeholder="Your Message" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg w-full hover:bg-blue-700 transition">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+
+
+  </main>
+
+  <script>
+    // Handle navigation
+    const navLinks = document.querySelectorAll(".nav-link");
+    const sections = document.querySelectorAll(".section");
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    function showSection(id) {
+      sections.forEach(section => {
+        section.classList.remove("active");
+        if (section.id === id) section.classList.add("active");
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("text-blue-600", "font-bold");
+        if (link.getAttribute("href") === "#" + id) {
+          link.classList.add("text-blue-600", "font-bold");
+        }
+      });
+    }
+
+    navLinks.forEach(link => {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        const target = link.getAttribute("href").substring(1);
+        showSection(target);
+        mobileMenu.classList.add("hidden"); // close mobile menu
+      });
+    });
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // Show default section based on URL hash
+    window.addEventListener("load", () => {
+      const hash = window.location.hash.substring(1) || "home";
+      showSection(hash);
+    });
+  </script>
+</body>
+</html>
